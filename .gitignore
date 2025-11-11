@@ -1,0 +1,12 @@
+# BACKEND
+Backend/node_modules
+Backend/.env
+
+# FLUTTER FRONTEND
+Frontend/build
+Frontend/.dart_tool
+Frontend/.idea
+
+# SISTEMA
+.DS_Store
+
